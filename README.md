@@ -1,4 +1,4 @@
-# Case Study 8 – DeepDetect AI
+# Case Study 8 – DeepDetect AI (Flaw 3 & Flaw 6)
 ## Flaw 3: SQL Injection & Flaw 6: Cross-Site Request Forgery (CSRF)
 
 **Project:** DeepFake Forensics & Synthetic Media Authentication Platform
